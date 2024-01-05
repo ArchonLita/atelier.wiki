@@ -1,4 +1,4 @@
-#\# Events
+# Events
 
 Events identifiers are created using `createEvent<EventType>()`. This is a tag identifying the type of data passed to the event, and its unique id. These are used when calling calling events with emitters, or subscribing to them in listeners.
 
