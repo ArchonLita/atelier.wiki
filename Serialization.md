@@ -1,3 +1,5 @@
+# Serialization
+
 When starting and stopping the atelier server, we need to be keep track of various different objects in a character sheet. The process of converting an object to JSON is serialization, and the opposite direction is deserialization. This can be done with the `serialize` and `deserialize` functions.
 
 When storing objects, we only want to serialize certain fields. Other fields, such as calculated character stats, or actions should be ignored. By default, all objects will have every single field serialized. Classes with the `@Property()` decoration will only have fields with that decoration serialized.
@@ -37,4 +39,5 @@ const wrapperData = serialize(wrapper); // {{ foo: 0 }}
 deserialize(wrapperData, ExampleWrapper); // {{ foo: 0, bar: 0}}
 ```
 
-## Subclasses
+# Subclass Serialization
+If we are serializing an abstract object with many implementations, we can keep track of these implementations using `TypeMap`.
