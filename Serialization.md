@@ -41,3 +41,5 @@ deserialize(wrapperData, ExampleWrapper); // {{ foo: 0, bar: 0}}
 
 # Subclass Serialization
 If we are serializing an abstract object with many implementations, we can keep track of these implementations using `TypeMap`. These objects can be passed into the `@Property` decorator in order to serialize subclasses. When serializing, an additional `_id` field will be added to denote which subclass the serialized object is. Defined classes can be automatically registered to a `TypeMap` if they are placed in the `content` folder and have the `Register` decoration with the corresponding TypeMap.
+
+An example of this can be found in the [Serialization unit tests](https://github.com/ArchonLita/atelier/blob/main/server/src/api/Data.test.ts)
